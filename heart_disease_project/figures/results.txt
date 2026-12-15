@@ -1,0 +1,12 @@
+Test accuracy: 0.803
+ROC AUC: 0.897
+5-fold CV accuracy: 0.844
+
+              precision    recall  f1-score   support
+
+  No disease       0.83      0.71      0.77        28
+     Disease       0.78      0.88      0.83        33
+
+    accuracy                           0.80        61
+   macro avg       0.81      0.80      0.80        61
+weighted avg       0.81      0.80      0.80        61
