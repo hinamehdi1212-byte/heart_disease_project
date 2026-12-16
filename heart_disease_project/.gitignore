@@ -1,4 +1,303 @@
+# GitHub Copilot session database
+.copilot/
+**/.copilot/
+
+# Python environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Machine learning models
+models/
+saved_models/
+checkpoints/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Datasets
+datasets/
+raw_data/
+processed_data/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs and cache
+*.log
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
 venv/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+
+# ==================================================
+# PYTHON GITIGNORE - AI / ML / DATA SCIENCE
+# ==================================================
+
+# ------------------ PYTHON ------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyd
+*.egg
+*.manifest
+
+# ------------------ VIRTUAL ENVIRONMENTS ------------------
+venv/
+.venv/
+env/
+ENV/
+virtualenv/
+.python-version
+pip-wheel-metadata/
+
+# ------------------ ENVIRONMENT & SECRETS ------------------
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+credentials.json
+secrets.json
+service-account.json
+token.json
+
+# ------------------ JUPYTER NOTEBOOK ------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ------------------ MACHINE LEARNING MODELS ------------------
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.keras
+*.pt
+*.pth
+*.pth.tar
+*.onnx
+*.safetensors
+*.model
+*.bin
+*.tflite
+*.pb
+*.ckpt
+*.weights
+*.gguf
+*.ggml
+
+# ------------------ MODEL DIRECTORIES ------------------
+models/
+saved_models/
+trained_models/
+checkpoints/
+weights/
+model_weights/
+artifacts/
+
+# ------------------ DATASETS ------------------
+data/
+datasets/
+raw_data/
+processed_data/
+training_data/
+test_data/
+validation_data/
+
+# Large data files
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.arrow
+*.h5ad
+*.npy
+*.npz
+*.mat
+*.rds
+*.sav
+*.dta
+*.db
+*.sqlite
+*.sqlite3
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# ------------------ DEEP LEARNING ------------------
+wandb/
+mlruns/
+lightning_logs/
+tensorboard/
+runs/
+ray_results/
+outputs/
+results/
+
+# ------------------ HUGGING FACE ------------------
+.cache/huggingface/
+.cache/torch/
+.cache/transformers/
+.cache/datasets/
+huggingface/
+transformers_cache/
+
+# ------------------ PYTORCH ------------------
+*.pt
+*.pth
+torch_extensions/
+.triton/
+
+# ------------------ TENSORFLOW / KERAS ------------------
+saved_model/
+logs/fit/
+
+# ------------------ SCIKIT-LEARN / XGBOOST ------------------
+*.ubj
+*.jsonl
+
+# ------------------ API / WEB APPLICATIONS ------------------
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+instance/
+static/uploads/
+media/uploads/
+
+# ------------------ LOGS ------------------
+*.log
+logs/
+log/
+npm-debug.log*
+
+# ------------------ CACHE ------------------
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.dmypy.json
+.pytype/
+hypothesis/
+.tox/
+.nox/
+
+# ------------------ TESTING ------------------
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+test-results/
+junit.xml
+
+# ------------------ BUILD / DISTRIBUTION ------------------
+build/
+dist/
+.eggs/
+*.egg-info/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+
+# ------------------ IDE / EDITORS ------------------
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# ------------------ WINDOWS ------------------
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ------------------ MACOS ------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ------------------ LINUX ------------------
+*~
+.fuse_hidden*
+.directory
+
+# ------------------ TEMPORARY FILES ------------------
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.backup
+temp/
+tmp/
+
+# ------------------ DOCUMENTATION BUILD ------------------
+docs/_build/
+
+# ------------------ ENVIRONMENT MANAGERS ------------------
+.conda/
+conda-meta/
+
+# ------------------ DATABASE / LOCAL STORAGE ------------------
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# ------------------ OTHER GENERATED FILES ------------------
+*.cache
+*.pid
+*.seed
+*.stackdump
+.DS_Store?
+
+# ==================================================
+# END OF GITIGNORE
+# ==================================================
